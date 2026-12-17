@@ -1,34 +1,37 @@
-# eskom-water-dashboard
-Water monitoring dashboard system built with Python and web technologies.
+# Power Plant Water Monitoring Dashboard
 
-# Eskom Water Monitoring Dashboard
+A web dashboard that monitors water use in power-station cooling systems — consumption, cooling performance, leak alerts and predictive insights — built with **Python Flask** and **Chart.js**.
 
-## Description
-A monitoring dashboard designed to track water usage in power plant cooling systems.
+> Learning project built during my software development learnership. Concept based on Eskom's cooling-water challenges; **not affiliated with or endorsed by Eskom**. Data is simulated.
+
+<!-- Add a screenshot: docs/dashboard.png -->
 
 ## Features
-- Water consumption monitoring
-- Cooling system performance tracking
-- Leak detection
-- Predictive analytics
-- Maintenance reporting
+- 💧 **Water consumption monitoring** — live-updating usage charts
+- 🌡️ **Cooling system performance** — tracks efficiency against weather data (Open-Meteo API)
+- 🚨 **Leak detection** — flags abnormal usage spikes
+- 📈 **Predictive analytics** — trend forecasts with Pandas
+- 🛠️ **Maintenance reporting** — summaries for planning
 
-## Technologies
-Python
-Flask
-HTML
-CSS
-JavaScript
+## Tech
+Python · Flask · Pandas · Open-Meteo API · HTML · CSS · JavaScript · Chart.js
 
-## Project Structure
-backend - server logic
-templates - HTML pages
-static - CSS and images
+## Structure
+```
+backend/        Flask app (app.py) and data simulation (data_simulation.py)
+  templates/    dashboard.html
+  static/       style.css, images
+documentation/  project overview and notes
+```
 
-## How to Run
-1. Install Python
-2. Open a command prompt (CMD) and navigate to the folder containing your project files (for example, if it’s on the Desktop in a folder called Eskom Project, use cd %USERPROFILE%\Desktop\Eskom Project). 
-3. It’s recommended to create a virtual environment to isolate project dependencies by running python -m venv venv and then activating it with venv\Scripts\activate on Windows CMD. 
-4. Once the environment is active, install the required libraries with pip install Flask pandas flask-cors  and pip install openmeteo-requests requests-cache retry-requests pandas 
-5.Make sure your folder structure is correct, with app.py and data_simulation.py in the main folder, dashboard.html in a templates folder, and style.css and any images inside a static folder. 
-6. To run the dashboard, execute python app.py in CMD, and the server should start with an address like http://127.0.0.1:5000/. Open this URL in a web browser to view the dashboard. If anything doesn’t appear, check that all static files are in place, Chart.js is properly loaded, and the browser console shows no errors. To stop the server, press Ctrl + C in CMD. Following these steps ensures the dashboard runs correctly on any computer.
+## Run locally (Windows)
+```bash
+python -m venv venv
+venv\Scripts\activate
+pip install Flask flask-cors pandas openmeteo-requests requests-cache retry-requests
+python app.py
+```
+Then open http://127.0.0.1:5000/
+
+## Author
+**Khuthadzo Netshiswinzhe** — Lead Software Engineer · [GitHub](https://github.com/Khuthikt)
